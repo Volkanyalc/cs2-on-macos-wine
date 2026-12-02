@@ -1,0 +1,14 @@
+# Downloaded / generated runtime files
+*.app/
+*.tar.gz
+*.zip
+*.exe
+*.dll
+wine-prefix/
+dxvk-*/
+dxvk-cache/
+
+# macOS / temporary
+.DS_Store
+*.tmp
+*.log
